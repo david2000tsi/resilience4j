@@ -44,6 +44,14 @@ resilience4j:
     instances:
       rl:
         baseConfig: default
+  retry:
+    configs:
+      default:
+        max-attempts: 5
+        wait-duration: 1s
+    instances:
+      rt:
+        baseConfig: default
 logging:
   level:
     com.java.resilience4j: trace
