@@ -52,6 +52,14 @@ resilience4j:
     instances:
       rt:
         baseConfig: default
+  timelimiter:
+    configs:
+      default:
+        cancel-running-future: true
+        timeout-duration: 2s
+    instances:
+      tl:
+        baseConfig: default
 logging:
   level:
     com.java.resilience4j: trace
