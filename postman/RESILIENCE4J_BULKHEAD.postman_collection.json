@@ -1,0 +1,110 @@
+{
+  "info": {
+    "_postman_id": "a8ece729-e912-4283-98f7-73443ee60dfd",
+    "name": "RESILIENCE4J_BULKHEAD",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30018814"
+  },
+  "item": [
+    {
+      "name": "BULKHEAD 1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/bh/wait",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "bh",
+            "wait"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BULKHEAD 2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/bh/wait",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "bh",
+            "wait"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BULKHEAD 3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/bh/wait",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "bh",
+            "wait"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BULKHEAD 4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/bh/wait",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "bh",
+            "wait"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BULKHEAD 5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/bh/wait",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "bh",
+            "wait"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

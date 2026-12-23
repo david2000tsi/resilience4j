@@ -1,0 +1,328 @@
+{
+  "info": {
+    "_postman_id": "a97e836f-a18e-4dec-a3a5-f327775d8e9b",
+    "name": "RESILIENCE4J",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30018814"
+  },
+  "item": [
+    {
+      "name": "ACTUATOR",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR CIRCUIT BREAKERS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/circuitbreakers",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "circuitbreakers"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR CIRCUIT BREAKERS EVENTS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/circuitbreakerevents",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "circuitbreakerevents"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR RATE LIMITERS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/ratelimiters",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "ratelimiters"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR RATE LIMITERS EVENTS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/ratelimiterevents",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "ratelimiterevents"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR RETRIES",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/retries",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "retries"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR RETRIES EVENTS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/retryevents",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "retryevents"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR TIME LIMITERS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/timelimiters",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "timelimiters"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR TIME LIMITERS EVENTS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/timelimiterevents",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "timelimiterevents"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR BULK HEADS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/bulkheads",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "bulkheads"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ACTUATOR BULK HEADS EVENTS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/bulkheadevents",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "actuator",
+            "bulkheadevents"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CIRCUIT BREAKER",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/cb/wait",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cb",
+            "wait"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RATE LIMITER",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/rl",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "rl"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RETRY",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/rt/ex",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "rt",
+            "ex"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TIME LIMITER",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/tl/ex",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "tl",
+            "ex"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BULKHEAD",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/bh/wait",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "bh",
+            "wait"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
