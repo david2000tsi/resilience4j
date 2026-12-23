@@ -60,6 +60,13 @@ resilience4j:
     instances:
       tl:
         baseConfig: default
+  bulkhead:
+    metrics:
+      enabled: true
+    instances:
+      bh:
+        max-concurrent-calls: 3
+        max-wait-duration: 1
 logging:
   level:
     com.java.resilience4j: trace
